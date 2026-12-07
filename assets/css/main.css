@@ -275,6 +275,26 @@ body {
   margin-top: 1.5rem;
 }
 
+.category-cloud-section {
+  margin-bottom: 3rem;
+}
+
+.category-cloud {
+  line-height: 2.5;
+}
+
+.category-cloud a {
+  display: inline-block;
+  margin: 0.25rem 0.5rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.category-cloud a:hover {
+  transform: scale(1.1);
+  text-decoration: underline;
+}
+
 /* ===========================
    Responsive Layout
    =========================== */
