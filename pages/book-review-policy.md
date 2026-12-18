@@ -1,9 +1,11 @@
 ---
 layout: page
 title: "Book Review Policy"
-subtitle: "🟢 REVIEW STATUS: OPEN"
+subtitle: "🔴 REVIEW STATUS: CLOSED"
 permalink: /book-review-policy/
 ---
+
+**Update: I have a number of books to review. I'll reopen when I catch up.**
 
 I love reading and generally review every book I read. Reviews are published on this website and may also be shared on Goodreads and LibraryThing to help readers discover new authors and stories.
 
